@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700&display=swap');
+
+:root {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  --bg: #f5f6f8;
+  --panel: #ffffff;
+  --panel-soft: #fafafa;
+  --text: #17202b;
+  --muted: #87919e;
+  --border: #e7e9ed;
+  --grid: #eceef1;
+  --sidebar: #0d1726;
+  --sidebar-text: #aab4c1;
+  --yellow: #f5b800;
+  --yellow-soft: #fff7d9;
+  --tracker-shadow: rgba(31, 44, 61, .09);
+}
+:root[data-theme='dark'] {
+  --bg: #111722;
+  --panel: #17202d;
+  --panel-soft: #111925;
+  --text: #edf2f7;
+  --muted: #929dab;
+  --border: #283444;
+  --grid: #263241;
+  --sidebar: #090f18;
+  --tracker-shadow: rgba(0, 0, 0, .24);
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; background: var(--bg); color: var(--text); }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
